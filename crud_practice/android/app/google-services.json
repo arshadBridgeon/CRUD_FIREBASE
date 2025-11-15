@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "420888830835",
+    "project_id": "crudnew-d296a",
+    "storage_bucket": "crudnew-d296a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420888830835:android:adc4eaec632dfce1ee5b06",
+        "android_client_info": {
+          "package_name": "com.example.crud_practice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkao2_EtPRfDCKmLcjh3a96wvYRbsdhEs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
